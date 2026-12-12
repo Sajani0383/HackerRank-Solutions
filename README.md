@@ -1,6 +1,6 @@
 # HackerRank Solutions
 
-Python and Java solutions to **140 non-empty challenge files**. Four checked-in files are empty placeholders and are excluded from the solved count.
+Python and Java solutions to **140 HackerRank challenges** across core language, data structures, text processing, NumPy, and object-oriented programming.
 
 ## Python basics and data structures
 
